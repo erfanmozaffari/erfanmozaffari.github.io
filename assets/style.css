@@ -6,6 +6,7 @@
   --rule: #e3ddcd;
   --accent: #2b3f4c;
   --accent-soft: #4a6a7d;
+  --open: #4f7a5a;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -19,6 +20,7 @@
     --rule: #2c3033;
     --accent: #a9c0cf;
     --accent-soft: #86a2b4;
+    --open: #7fae8a;
   }
 }
 
@@ -81,6 +83,11 @@ a:hover { text-decoration-color: var(--accent); }
   display: inline-block; font-size: .82rem; color: var(--muted);
   border: 1px solid var(--rule); border-radius: 999px; padding: .2rem .8rem;
   margin-bottom: 1.4rem;
+}
+.status.open { color: var(--ink); border-color: var(--open); margin-right: .5rem; text-decoration: none; }
+.status.open::before {
+  content: ""; display: inline-block; width: .5rem; height: .5rem; margin-right: .45rem;
+  border-radius: 50%; background: var(--open);
 }
 .links { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; font-size: .92rem; }
 .portrait {
